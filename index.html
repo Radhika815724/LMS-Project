@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar" style="display: none;">
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="library.jpeg" alt="LMS logo" class="logo-img">
+                <span>LMS Library</span>
+            </a>
+            <ul>
+                <li><a href="#" id="home-link">Home</a></li>
+                <li><a href="#" id="courses-link">Courses</a></li>
+                <li><a href="#" id="logout-link">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="login-section">
+        <div class="login-container">
+            <h2>Welcome to LMS</h2>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Enter your name" required>
+                <div class="remember-container">
+                    <input type="checkbox" id="remember-me">
+                    <label for="remember-me">Remember me</label>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="home-section" style="display: none;">
+        <div class="hero-section">
+            <div class="hero-content">
+                <h1 id="welcome-user">Welcome back!</h1>
+                <p>Continue your learning journey and unlock new skills every day.</p>
+                <div class="stats-cards">
+                    <div class="stat-card">
+                        <h3 id="courses-completed">0</h3>
+                        <p>Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="total-lessons">0</h3>
+                        <p>Lessons</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="learning-streak">0</h3>
+                        <p>Days Learning</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2>Your Courses</h2>
+            <div id="courses-list" class="courses-grid">
+                <!-- Courses will be populated here -->
+            </div>
+
+            <div class="library-section">
+                <div class="library-top">
+                    <h2>Featured Book</h2>
+                    <p>Enjoy this spotlight book to help you learn faster.</p>
+                </div>
+                <div class="book-display">
+                    <img src="book.jpg" alt="Featured book cover" class="book-display-img">
+                    <div class="book-display-info">
+                        <h3>Learning Design & Code</h3>
+                        <p>Explore practical guides, examples, and useful tips in one animated book display.</p>
+                        <p class="book-author">by LMS Academy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
